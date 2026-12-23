@@ -2,7 +2,9 @@
 
 **Full-Stack & AI Systems Engineer** architecting agentic workflows and multi-tenant SaaS platforms that scale.
 
-[LinkedIn](https://linkedin.com/in/faizan-siddique-b20962298) · [Email](mailto:contact.faizan193@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/faizan-siddique-b20962298)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact.faizan193@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B35?style=for-the-badge&logo=googlechrome&logoColor=white)](https://faizansiddique.dev)
 
 ---
 
