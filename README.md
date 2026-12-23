@@ -1,97 +1,69 @@
 # Faizan Siddique
 
-**Full-Stack & AI Systems Engineer** architecting agentic workflows and multi-tenant SaaS platforms that scale.
+**Full-Stack & AI Engineer** based in Islamabad, Pakistan.
+
+I build AI agents, backend services, and multi-tenant web applications with Python and TypeScript. My work focuses on reliable AI workflows, data isolation, and maintainable software.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/faizan-siddique-b20962298)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact.faizan193@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF6B35?style=for-the-badge&logo=googlechrome&logoColor=white)](https://faizansiddique.dev)
 
----
+## Experience
 
-## Current Work
+**Co-Founder at [Simphic](https://simphic.com)** · Apr 2026 – Present
 
-- **Former AI/ML Trainee @ Futurenostics** — Bridging raw data pipelines and production AI architecture.
-- **Co-Founder @ Simphic** — Designing core infrastructure, system topologies, and B2B software architectures.
-- **Architecting AdAura & AgencyOS** — Shipping autonomous multi-agent AI pipelines and strictly isolated multi-tenant SaaS infrastructure.
+I design the architecture and lead development of AdAura, a platform for planning and creating ad campaigns.
 
----
+**AI/ML Intern at [Futurenostics](https://www.futurenostics.com/)** · Remote · Sep – Oct 2026
 
-## Engineering Approach
+I built a refund approval system with Python, FastAPI, and LangGraph, backed by 170 automated tests.
 
-I build software that is **simple, maintainable, observable, and scalable**. Every architectural decision is a trade-off; I focus on solving real business bottlenecks rather than shipping isolated scripts or thin AI wrappers.
+**Full-Stack Developer Intern at [Teckpik](https://www.linkedin.com/company/teckpik/)** · Remote · Jul – Sep 2026
 
-- **Agentic AI & ML Systems:** Stateful multi-agent orchestration, automated quality-scoring loops, RAG pipelines, and hybrid vector search.
-- **Multi-Tenant SaaS:** Strict workspace isolation, row-level security (RLS), credit-metering engines, and granular RBAC.
-- **Backend & Data Engineering:** High-concurrency APIs, real-time telemetry aggregation, and relational schema modeling.
-- **Spec-Driven Architecture:** Translating complex business logic into FRS specs, C4/layered diagrams, and production code before writing the first endpoint.
+I built responsive interfaces, integrated REST APIs, and participated in code reviews for the team's web applications.
 
----
+## Selected Projects
 
-## Flagship AI Architecture: [AdAura](https://github.com/faizan-siddique193/AdAura) *(Active Development)*
+### AdAura · In development · Private
 
-**End-to-End Autonomous Ad-Tech & Marketing Automation SaaS for Fashion Enterprises**
-An enterprise web platform that replaces fragmented marketing tools with a unified, stateful AI pipeline—handling everything from brand profiling to live campaign optimization.
+An AI advertising platform for fashion brands. It uses brand information to generate campaign briefs, advertising copy, and visual content. The system evaluates generated creatives against campaign requirements before user approval.
 
-- **Persistent Brand Context Engine:** Captures product catalogs, target demographics, language preferences, and budget constraints once, injecting this context across all downstream AI agents.
-- **Automated Campaign Planning:** Generates data-driven media briefs detailing optimal ad channels, posting schedules, frequency targets, and cross-platform budget allocations.
-- **Multimodal Content & Creative Generation:** Transforms raw product uploads into platform-sized promotional visuals alongside localized ad copy, product descriptions, and multi-variant CTAs.
-- **Automated AI Quality Gate (Judge Agent):** Evaluates all generated creatives and copy against the initial campaign brief *before* user review, outputting a deterministic quality score and a targeted improvement recommendation per asset.
-- **Direct Ad-Network Execution & Telemetry:** Publishes approved campaigns directly to connected ad networks (Meta API), aggregating live CTR, reach, impressions, engagement, and spend into a single control plane.
-- **Anomaly Detection & Human-in-the-Loop Optimization:** Continuously monitors live telemetry to flag creative fatigue or performance drops, proposing actionable interventions (creative refresh, audience pivot, or budget reallocation) gated by one-click user approval.
-- **Tiered Credit & Subscription Engine:** Manages monthly AI generation credits, active campaign slots, and linked ad-account quotas via Paddle billing.
-- **Stack:** `Next.js` `FastAPI` `LangGraph` `Python` `Supabase` `Paddle`
+**Stack:** Python, FastAPI, LangGraph, Next.js, Supabase, Paddle
 
----
+[Case Study](https://faizansiddique.dev/work/adaura)
 
-## Featured Systems
+### AgencyOS · In development · Private
 
-### [AgencyOS](https://github.com/faizan-siddique193/agency-os) *(Active Development)*
-Multi-tenant operating system engineered to help software agencies centralize operations, ship on time, and protect their margins.
+A multi-tenant platform for software agencies to manage projects, clients, and internal operations. Workspace isolation and role-based access control are implemented. Client portals, workflow automation, and usage metering are planned.
 
-- **Architecture:** Multi-tenancy, strict workspace isolation, RBAC, client portals, automated workflows
-- **Stack:** `Next.js` `TypeScript` `Node.js` `PostgreSQL` `Prisma`
-- **Status:** Core foundation, tenant isolation, and RBAC auth complete. Building AI workflow automation, client portals, and usage metering next.
+**Stack:** TypeScript, Next.js, Node.js, PostgreSQL, Prisma
 
-### [MediTriage AI](https://github.com/faizan-siddique193/MediTriage)
-Multi-agent clinical triage platform combining Retrieval-Augmented Generation (RAG), specialized diagnostic agents, and intelligent symptom routing.
+### [Refund Approval System](https://github.com/faizan-siddique193/refund-approval-system)
 
-- **Stack:** `Python` `FastAPI` `LangChain` `Groq` `ChromaDB`
+An AI-assisted refund processing system that separates language model reasoning from financial authorization. The model interprets customer requests, while predefined business rules determine routing and approval. The system is backed by 170 automated tests.
 
-### [refund_approval_system](https://github.com/faizan-siddique193/refund-approval-system)
-Automated decision and workflow engine designed to evaluate, route, and process customer refund requests using rule-based and AI-assisted validation pipelines.
+**Stack:** Python, FastAPI, LangGraph, PostgreSQL
 
-- **Architecture:** Automated claim evaluation, deterministic routing logic, approval state management
-- **Stack:** `Python` `FastAPI` `LangChain` `PostgreSQL`
+[Repository](https://github.com/faizan-siddique193/refund-approval-system) · [Case Study](https://faizansiddique.dev/work/refund-agent)
 
-### [CollabFlow](https://github.com/faizan-siddique193/collab-flow)
-Real-time team collaboration and project workflow platform engineered for seamless task synchronization and workspace management.
+## Technical Skills
 
-- **Architecture:** Workspace state synchronization, role-based permissions, structured task pipelines
-- **Stack:** `Next.js` `TypeScript` `Node.js` `PostgreSQL` `Tailwind CSS`
-
-### [BookNest](https://github.com/faizan-siddique193/BookNest)
-Full-stack reading platform exploring personalized recommendation engines and AI-assisted discovery.
-
-- **Stack:** `Next.js` `Node.js` `Express` `MongoDB`
-
----
-
-## Tech Stack
-
-| Layer | Technologies |
+| Area | Technologies |
 | :--- | :--- |
-| **Languages** | `TypeScript` `Python` `JavaScript` `SQL` |
-| **AI & Orchestration** | `LangGraph` `LangChain` `RAG` `Groq` `Pinecone` `ChromaDB` `n8n` |
-| **Backend** | `FastAPI` `Node.js` `Express` `Prisma` `Mongoose` |
-| **Frontend** | `Next.js` `React` `Tailwind CSS` `shadcn/ui` |
-| **Data & Infra** | `PostgreSQL` `Supabase` `Neon` `MongoDB` `Docker` `Vercel` |
+| Languages | Python, TypeScript, JavaScript, SQL |
+| AI & Machine Learning | LangGraph, LangChain, RAG, QLoRA, Vector Search |
+| Backend | FastAPI, Node.js, Express, Prisma |
+| Frontend | React, Next.js, Tailwind CSS |
+| Databases | PostgreSQL, MongoDB, Supabase |
+| Infrastructure | Docker, Vercel, Git, Microsoft Azure, GCP |
 
----
+## Education
 
-## Education & Availability
+**B.S. in Software Engineering**  
+Air University, Islamabad · Expected 2027
 
-Completing a B.S. in Software Engineering at Air University, Islamabad (2027). Currently open to Software Engineer and AI Systems roles, and architectural collaborations.
+## Availability
 
----
+Open to software engineering and AI engineering opportunities in Islamabad and remotely.
 
-> *"Good software isn't defined by the number of features it has, but by how well it solves real problems and adapts as those problems evolve."*
+[Portfolio](https://faizansiddique.dev) · [LinkedIn](https://linkedin.com/in/faizan-siddique-b20962298) · [Email](mailto:contact.faizan193@gmail.com)
